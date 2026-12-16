@@ -1,11 +1,11 @@
-### building things in the open.
+### endlessly curious.
 
-Most of my time goes into [InteraOne](https://github.com/InteraOne/InteraOne), an open-source AI support platform.
+I like understanding how things work, especially when the abstractions start to leak.
 
-Also working on [DrawBoard](https://github.com/Abhiiishek44/DrawBoard), a local-first whiteboard that lets you draw with AI.
+Somewhere between reading source code, exploring systems, and building things that probably started as a weekend experiment.
 
-I like working on agent systems, developer tools, and the infrastructure behind them. Occasionally, I send patches upstream.
+Currently working on [InteraOne](https://github.com/InteraOne/InteraOne).
 
-I prefer building in public and keeping software open.
+Big on open source, open standards, and software that people can make their own.
 
-[abhishekkumbhar.dev](https://abhishekkumbhar.dev)
+[elsewhere on the internet ↗](https://abhishekkumbhar.dev)
